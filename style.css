@@ -157,3 +157,8 @@ input:user-invalid {
     color: red;
  padding-left: 3px;
 }
+.submit-container{
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
