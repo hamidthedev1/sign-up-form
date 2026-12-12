@@ -144,7 +144,7 @@ input:focus {
     box-shadow: 0 0 5px var(--input-focus-shadow-color);
 }
 input:user-invalid {
-    border: 1px solid pink;
+    border: 1px solid red;
 }
 
 
@@ -152,4 +152,8 @@ input:user-invalid {
     color: #596D48;
     text-decoration: none;
     font-weight: bold;
+}
+ span {
+    color: red;
+ padding-left: 3px;
 }
